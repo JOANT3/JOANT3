@@ -208,7 +208,7 @@ I'm always excited to connect with developers, creators and technology enthusias
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+<a href="https://www.linkedin.com/in/joan-t-7404b2355/">
 <img src="https://img.shields.io/badge/LinkedIn-JOAN%20T-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 

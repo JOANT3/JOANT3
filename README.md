@@ -103,15 +103,27 @@
 
 ---
 
+
 <!-- ================= GITHUB STATISTICS ================= -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JOANT3&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Statistics"/>
+<img
+  height="180"
+  src="https://github-readme-stats.vercel.app/api?username=JOANT3&show_icons=true&theme=default&title_color=EF93C4&icon_color=FF69B4&text_color=333333&border_color=F8BBD0&hide_border=false"
+  alt="JOAN T GitHub Statistics"
+/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JOANT3&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
+<img
+  height="180"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=JOANT3&layout=compact&theme=default&title_color=EF93C4&text_color=333333&border_color=F8BBD0"
+  alt="JOAN T Most Used Languages"
+/>
+
+</div>
+
 
 <br/><br/>
 

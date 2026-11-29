@@ -157,6 +157,7 @@
 
 ---
 
+
 <!-- ================= CONNECT ================= -->
 
 ## 💌 Let's Connect!
@@ -179,19 +180,11 @@ I'm always excited to connect with developers, creators and technology enthusias
 <img src="https://img.shields.io/badge/Email-Contact%20Me-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<br/><br/>
-
-### 💗 Thanks for visiting my profile!
-
-**If you like my work, don't forget to ⭐ my repositories!**
-
 </div>
 
 ---
 
-
-
-<!-- 💗 JOAN T - PROFILE FOOTER -->
+<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
@@ -206,3 +199,4 @@ I'm always excited to connect with developers, creators and technology enthusias
 <p><sub>© 2026 JOAN T | All Rights Reserved</sub></p>
 
 </div>
+

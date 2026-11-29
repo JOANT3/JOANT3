@@ -47,7 +47,7 @@
 
 ### Hi, I'm JOAN T!
 
-- 🎓 Second-year **B.E. Electronics and Communication Engineering** student at Hindusthan College of Engineering and Technology, Coimbatore (2024–2028) · **CGPA 8.2/10**
+- 🎓 Third-year **B.E. Electronics and Communication Engineering** student at Hindusthan College of Engineering and Technology, Coimbatore (2024–2028) · **CGPA 8.2/10**
 - 🏆 **Led 3 hackathon teams** from problem statement to working prototype. Our **Smart SOS Emergency Button** placed in the **Top 10**.
 - 🔌 **Embedded & IoT:** ESP32-based prototypes, custom PCB design in **KiCad**, sensor-based hardware.
 - 💻 **Software:** Android apps, web frontends and **Node.js** backends for my team's prototypes.

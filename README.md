@@ -47,14 +47,13 @@
 
 ### Hi, I'm JOAN T!
 
-- 🎓 B.E. Electronics and Communication Engineering.
-- 💻 Interested in Software as well as Core Electronics.
-- 🌱 Currently learning VLSI Physical Design.
-- 🔬 Passionate about semiconductor technology and chip design.
-- 🚀 Exploring innovative projects and emerging technologies.
-- 💡 Love solving problems and developing creative ideas.
-- 🎯 Aspiring to build a career in the technology industry.
-- 🤝 Open to collaboration and learning opportunities.
+- 🎓 Second-year **B.E. Electronics and Communication Engineering** student at Hindusthan College of Engineering and Technology, Coimbatore (2024–2028) · **CGPA 8.2/10**
+- 🏆 **Led 3 hackathon teams** from problem statement to working prototype. Our **Smart SOS Emergency Button** placed in the **Top 10**.
+- 🔌 **Embedded & IoT:** ESP32-based prototypes, custom PCB design in **KiCad**, sensor-based hardware.
+- 💻 **Software:** Android apps, web frontends and **Node.js** backends for my team's prototypes.
+- 🔬 Core interests: Embedded Systems, IoT, Digital System Design, VLSI and Communication Systems.
+- 📜 NPTEL certified: Introduction to IoT · Industry 4.0 & Industrial IoT · Fundamentals of AI.
+- 🎯 Seeking an **embedded systems / core electronics** or **software development** internship.
 - 📩 Email: **joanece07@gmail.com**
 
 <br/>
@@ -65,7 +64,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,arduino,linux,git&perline=2" width="100%" alt="Technology Icons"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,nodejs,arduino,matlab&perline=2" width="100%" alt="Technology Icons"/>
 
 <br/>
 

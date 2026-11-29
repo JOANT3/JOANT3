@@ -85,11 +85,11 @@
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,html,css&theme=light" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,html,css,solidity&theme=light" alt="Programming Languages"/>
 
 ### Development & Frameworks
 
-<img src="https://skillicons.dev/icons?i=react,nodejs,bootstrap,arduino&theme=light" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,vite,tailwind,threejs,bootstrap,arduino&theme=light" alt="Development Tools"/>
 
 ### Tools & Platforms
 
@@ -100,6 +100,34 @@
 *✨ Always learning, building and exploring new technologies.*
 
 </div>
+
+---
+
+<!-- ================= FEATURED PROJECTS ================= -->
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<a href="https://github.com/JOANT3/smart-sos-button">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JOANT3&repo=smart-sos-button&title_color=EF93C4&icon_color=FF69B4&text_color=333333&border_color=F8BBD0" alt="Smart SOS Button"/>
+</a>
+<a href="https://github.com/JOANT3/rainpool">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JOANT3&repo=rainpool&title_color=EF93C4&icon_color=FF69B4&text_color=333333&border_color=F8BBD0" alt="RainPool"/>
+</a>
+<a href="https://github.com/JOANT3/packaging-data-dna">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JOANT3&repo=packaging-data-dna&title_color=EF93C4&icon_color=FF69B4&text_color=333333&border_color=F8BBD0" alt="Packaging Data DNA"/>
+</a>
+
+</div>
+
+<br/>
+
+| Project | What it does | Built with |
+|---|---|---|
+| 🆘 **[Smart SOS Button](https://github.com/JOANT3/smart-sos-button)** | IoT personal-safety system: an ESP32 SOS button sends live GPS and an audio clip to real-time parent and police dashboards, plus the Sentinel 360 mobile app. | ESP32 · Node.js · Express · Socket.IO · Capacitor |
+| 🌧️ **[RainPool](https://github.com/JOANT3/rainpool)** | Climate safety net for smallholder farmers: sensor, weather and satellite data feed an AI risk engine, and rule-based policies trigger automatic smart-contract payouts. App in English and Tamil. | FastAPI · Solidity · Hardhat · React · Android |
+| 📦 **[Packaging Data DNA](https://github.com/JOANT3/packaging-data-dna)** | EU PPWR readiness assistant that finds, explains and resolves packaging data conflicts across ERP data, supplier PDFs and certificates, with a full audit trail. Built for TECHgium. | FastAPI · React · TypeScript · Three.js |
 
 ---
 

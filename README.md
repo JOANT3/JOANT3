@@ -189,14 +189,23 @@ I'm always excited to connect with developers, creators and technology enthusias
 
 ---
 
-<!-- ================= FOOTER ================= -->
+
+<!-- 💗 PINK GITHUB PROFILE FOOTER -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&text=Keep%20Smiling%20%26%20Keep%20Coding!&fontSize=22&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%" alt="Pink Footer"/>
+<p>
+  If you like my work, don't forget to ⭐ my repositories!
+</p>
 
-**Made with 💗 by JOAN T**
+<hr/>
 
-<sub>© 2026 JOAN T | All Rights Reserved</sub>
+<h3>
+  <span style="color:#EF93C4;">Made with 💗 by JOAN T</span>
+</h3>
+
+<p>
+  <sub>© 2026 JOAN T | All Rights Reserved</sub>
+</p>
 
 </div>

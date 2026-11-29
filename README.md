@@ -51,6 +51,7 @@
 - 🏆 **Led 3 hackathon teams** from problem statement to working prototype. Our **Smart SOS Emergency Button** placed in the **Top 10**.
 - 🔌 **Embedded & IoT:** ESP32-based prototypes, custom PCB design in **KiCad**, sensor-based hardware.
 - 💻 **Software:** Android apps, web frontends and **Node.js** backends for my team's prototypes.
+- 🧩 **VLSI flow (Cadence):** RTL simulation with **Xcelium (xrun)**, logic synthesis with **Genus**, physical design with **Innovus**.
 - 🔬 Core interests: Embedded Systems, IoT, Digital System Design, VLSI and Communication Systems.
 - 📜 NPTEL certified: Introduction to IoT · Industry 4.0 & Industrial IoT · Fundamentals of AI.
 - 🎯 Seeking an **embedded systems / core electronics** or **software development** internship.
@@ -64,7 +65,7 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,nodejs,arduino,matlab&perline=2" width="100%" alt="Technology Icons"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java,js,html,css,nodejs,arduino,matlab&perline=2" width="100%" alt="Technology Icons"/>
 
 <br/>
 
@@ -89,6 +90,14 @@
 ### Development & Frameworks
 
 <img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,vite,tailwind,threejs,bootstrap,arduino&theme=light" alt="Development Tools"/>
+
+### VLSI & EDA Tools
+
+<img src="https://img.shields.io/badge/Verilog-RTL%20Design-EF93C4?style=for-the-badge&labelColor=1A1A1A" alt="Verilog"/>
+<img src="https://img.shields.io/badge/Cadence%20Xcelium-xrun%20Simulation-F8BBD0?style=for-the-badge&labelColor=1A1A1A" alt="Cadence Xcelium (xrun) simulation"/>
+<img src="https://img.shields.io/badge/Cadence%20Genus-Synthesis-FF69B4?style=for-the-badge&labelColor=1A1A1A" alt="Cadence Genus synthesis"/>
+<img src="https://img.shields.io/badge/Cadence%20Innovus-Physical%20Design-EF93C4?style=for-the-badge&labelColor=1A1A1A" alt="Cadence Innovus physical design"/>
+<img src="https://img.shields.io/badge/KiCad-PCB%20Design-F8BBD0?style=for-the-badge&logo=kicad&logoColor=white&labelColor=1A1A1A" alt="KiCad"/>
 
 ### Tools & Platforms
 

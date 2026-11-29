@@ -190,22 +190,19 @@ I'm always excited to connect with developers, creators and technology enthusias
 ---
 
 
-<!-- 💗 PINK GITHUB PROFILE FOOTER -->
+
+<!-- 💗 JOAN T - PROFILE FOOTER -->
 
 <div align="center">
 
-<p>
-  If you like my work, don't forget to ⭐ my repositories!
-</p>
+<h3>💗 Thanks for visiting my profile!</h3>
+
+<p>If you like my work, don't forget to ⭐ my repositories!</p>
 
 <hr/>
 
-<h3>
-  <span style="color:#EF93C4;">Made with 💗 by JOAN T</span>
-</h3>
+<h3>Made with 💗 by JOAN T</h3>
 
-<p>
-  <sub>© 2026 JOAN T | All Rights Reserved</sub>
-</p>
+<p><sub>© 2026 JOAN T | All Rights Reserved</sub></p>
 
 </div>

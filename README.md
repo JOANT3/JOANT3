@@ -1,43 +1,43 @@
 
-<!-- ========================================================= -->
-<!--                 JOAN T | GITHUB PROFILE                   -->
-<!-- ========================================================= -->
+<!-- ===================================================== -->
+<!--                 JOAN T | GITHUB PROFILE                -->
+<!-- ===================================================== -->
 
 <div align="center">
 
-<!-- RESPONSIVE PINK BANNER -->
+<!-- PINK RESPONSIVE HEADER -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=JOAN%20T&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Welcome%20to%20my%20GitHub%20Profile&descAlignY=55&descSize=18">
   <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=JOAN%20T&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Welcome%20to%20my%20GitHub%20Profile&descAlignY=55&descSize=18">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=JOAN%20T&fontSize=70&fontColor=ffffff" width="100%" alt="Pink Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=JOAN%20T&fontSize=70&fontColor=ffffff" width="100%" alt="Pink Header"/>
 </picture>
 
 # Hey there, I'm JOAN T 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Electronics+%26+Communication+Engineer;Aspiring+VLSI+Physical+Design+Engineer;Software+%26+Core+Electronics+Enthusiast;Creative+Thinker+%F0%9F%8C%B8;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Electronics+%26+Communication+Engineer;Aspiring+VLSI+Physical+Design+Engineer;Software+%26+Core+Electronics+Enthusiast;Creative+Thinker+%F0%9F%8C%B8;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing Animation"/>
 
 <br/>
 
 <a href="https://github.com/JOANT3">
-  <img src="https://img.shields.io/github/followers/JOANT3?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1A1A" alt="Followers"/>
+<img src="https://img.shields.io/github/followers/JOANT3?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1A1A" alt="Followers"/>
 </a>
 
 <a href="https://github.com/JOANT3?tab=repositories">
-  <img src="https://img.shields.io/github/stars/JOANT3?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1A1A" alt="Stars"/>
+<img src="https://img.shields.io/github/stars/JOANT3?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1A1A1A" alt="Stars"/>
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=JOANT3&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views"/>
 
 <br/><br/>
 
-**✨ Code • Create • Innovate • Inspire ✨**
+**✨ CODE • CREATE • INNOVATE • INSPIRE ✨**
 
 </div>
 
 ---
 
-<!-- ======================= ABOUT ME ======================= -->
+<!-- ================= ABOUT ME ================= -->
 
 ## 🌸 About Me
 
@@ -47,14 +47,14 @@
 
 ### Hi, I'm JOAN T!
 
-- 🎓 Pursuing **B.E. Electronics and Communication Engineering**.
-- 💻 Interested in **Software Development and Core Electronics**.
-- 🌱 Currently learning **VLSI Physical Design**.
+- 🎓 B.E. Electronics and Communication Engineering.
+- 💻 Interested in Software as well as Core Electronics.
+- 🌱 Currently learning VLSI Physical Design.
 - 🔬 Passionate about semiconductor technology and chip design.
 - 🚀 Exploring innovative projects and emerging technologies.
-- 💡 I love solving problems and turning ideas into reality.
+- 💡 Love solving problems and developing creative ideas.
 - 🎯 Aspiring to build a career in the technology industry.
-- 🤝 Open to learning, collaboration and new opportunities.
+- 🤝 Open to collaboration and learning opportunities.
 - 📩 Email: **joanece07@gmail.com**
 
 <br/>
@@ -65,7 +65,11 @@
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/JOANT3/JOANT3/raw/main/assets/profile.gif" width="100%" alt="Coding Animation"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,arduino,linux,git&perline=2" width="100%" alt="Technology Icons"/>
+
+<br/>
+
+**Electronics × Software**
 
 </td>
 </tr>
@@ -73,7 +77,7 @@
 
 ---
 
-<!-- ======================= TECH STACK ======================= -->
+<!-- ================= TECH STACK ================= -->
 
 ## 💻 Tech Stack & Tools
 
@@ -93,19 +97,19 @@
 
 <br/>
 
-*✨ Always exploring new technologies and expanding my skill set.*
+*✨ Always learning, building and exploring new technologies.*
 
 </div>
 
 ---
 
-<!-- ======================= GITHUB STATISTICS ======================= -->
+<!-- ================= GITHUB STATISTICS ================= -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JOANT3&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Stats"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=JOANT3&show_icons=true&hide_border=true&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&bg_color=0D1117&rank_icon=github" alt="GitHub Statistics"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JOANT3&layout=compact&hide_border=true&title_color=EF93C4&text_color=F8BBD0&bg_color=0D1117" alt="Top Languages"/>
 
@@ -113,7 +117,7 @@
 
 ### 🔥 GitHub Contribution Streak
 
-<img width="85%" src="https://streak-stats.demolab.com?user=JOANT3&theme=dark&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=F8BBD0&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=FFFFFF" alt="GitHub Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=JOANT3&theme=dark&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=F8BBD0&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=FFFFFF" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
@@ -125,66 +129,23 @@
 
 ---
 
-<!-- ======================= CONTRIBUTION SNAKE ======================= -->
+<!-- ================= CONTRIBUTION SNAKE ================= -->
 
 ## 🐍 Contribution Snake
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/JOANT3/JOANT3/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JOANT3/JOANT3/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JOANT3/JOANT3/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/JOANT3/JOANT3/output/github-contribution-grid-snake.svg" width="100%" alt="JOANT3 Contribution Snake"/>
+</picture>
 
 </div>
 
-<!--
-GITHUB ACTION SETUP
-
-Create this file:
-.github/workflows/snake.yml
-
-Paste the following:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: JOANT3
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Publish Snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-IMPORTANT:
-1. Enable GitHub Actions.
-2. Allow GitHub Actions to write to the repository.
-3. Run the workflow once manually.
-4. Check that the output branch is created.
-5. The snake animation will appear after successful generation.
--->
-
 ---
 
-<!-- ======================= CONNECT ======================= -->
+<!-- ================= CONNECT ================= -->
 
 ## 💌 Let's Connect!
 
@@ -192,18 +153,18 @@ IMPORTANT:
 
 I'm always excited to connect with developers, creators and technology enthusiasts!
 
-<br/>
+<br/><br/>
 
 <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
-  <img src="https://img.shields.io/badge/LinkedIn-JOAN%20T-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LinkedIn-JOAN%20T-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
 <a href="https://www.instagram.com/_joannnnn__/">
-  <img src="https://img.shields.io/badge/Instagram-joannnnn-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+<img src="https://img.shields.io/badge/Instagram-joannnnn-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
 <a href="mailto:joanece07@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
 <br/><br/>
@@ -216,11 +177,11 @@ I'm always excited to connect with developers, creators and technology enthusias
 
 ---
 
-<!-- ======================= FOOTER ======================= -->
+<!-- ================= FOOTER ================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&text=Keep%20Smiling%20%26%20Keep%20Coding!&fontSize=22&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%" alt="Pink Waving Footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&text=Keep%20Smiling%20%26%20Keep%20Coding!&fontSize=22&fontColor=ffffff&animation=fadeIn&fontAlignY=65" width="100%" alt="Pink Footer"/>
 
 **Made with 💗 by JOAN T**
 

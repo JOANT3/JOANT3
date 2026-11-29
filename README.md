@@ -185,7 +185,7 @@ I'm always excited to connect with developers, creators and technology enthusias
   <img src="https://img.shields.io/badge/LinkedIn-JOAN%20T-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://www.instagram.com/joannnnn/">
+<a href="https://www.instagram.com/_joannnnn__/">
   <img src="https://img.shields.io/badge/Instagram-joannnnn-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 

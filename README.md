@@ -121,9 +121,20 @@
 
 <br/><br/>
 
-### 📈 Contribution Activity Graph
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=JOANT3&bg_color=0D1117&color=F8BBD0&line=FF69B4&point=EF93C4&area=true&hide_border=true" alt="Contribution Activity Graph"/>
+<!-- 📈 CONTRIBUTION ACTIVITY GRAPH -->
+
+<h2 align="center">📈 Contribution Activity Graph</h2>
+
+<div align="center">
+
+<a href="https://github.com/JOANT3">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=JOANT3&bg_color=ffffff&color=EF93C4&line=FF69B4&point=EC6EAE&area=true&hide_border=true"
+    width="95%"
+    alt="JOANT3 Contribution Activity Graph"
+  />
+</a>
 
 </div>
 

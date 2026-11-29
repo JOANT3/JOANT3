@@ -43,9 +43,9 @@
 
 ### Hi, I'm [JOAN T]!
 
-- 🎓 I'm currently studying **[Your Degree / Course]**.
-- 💻 I'm interested in **[Your Areas of Interest]**.
-- 🌱 Currently learning **[Technologies You're Learning]**.
+- 🎓 I'm currently studying **[B.E ELECTRONICS AND COMMUNICATION ENGINEERING]**.
+- 💻 I'm interested in **[SOFTWARE AS WELL AS CORE]**.
+- 🌱 Currently learning **[VLSI PHYSICAL DESIGN]**.
 - 🚀 Working on exciting projects and creative ideas.
 - 💡 I love exploring technology and solving problems.
 - 🎯 My goal is to become a better developer every day.
@@ -185,21 +185,10 @@ I'm always excited to connect with developers, creators and technology enthusias
   <img src="https://img.shields.io/badge/LinkedIn-JOAN%20T-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://x.com/[YOUR_X_USERNAME]">
-  <img src="https://img.shields.io/badge/X-Connect-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-
 <a href="https://www.instagram.com/joannnnn/">
   <img src="https://img.shields.io/badge/Instagram-joannnnn-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
-<a href="https://www.tiktok.com/@[YOUR_TIKTOK_USERNAME]">
-  <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-
-<a href="https://www.youtube.com/@[YOUR_YOUTUBE_USERNAME]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
 
 <a href="mailto:joanece07@gmail.com">
   <img src="https://img.shields.io/badge/Email-joanece07%40gmail.com-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
